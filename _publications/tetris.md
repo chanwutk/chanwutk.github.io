@@ -6,7 +6,8 @@ authors: [[
   [Charlie Si, "https://www.linkedin.com/in/charliesi"],
   [Alvin Cheung, https://people.eecs.berkeley.edu/~akcheung/]
 ]]
-year: 2026
+year: 2027
+venue: VLDB
 links: [
   [arXiv, https://arxiv.org/abs/2605.25538],
   [Site, https://tetris-db.github.io/],
