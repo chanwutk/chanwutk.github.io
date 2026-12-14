@@ -7,7 +7,7 @@ authors: [[
   [Alvin Cheung, https://people.eecs.berkeley.edu/~akcheung/]
 ]]
 year: 2027
-venue: VLDB
+venue: SIGMOD
 links: [
   [arXiv, https://arxiv.org/abs/2605.25538],
   [Site, https://tetris-db.github.io/],
